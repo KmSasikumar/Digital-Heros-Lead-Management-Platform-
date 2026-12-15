@@ -12,6 +12,8 @@ const config: Config = {
   testEnvironment: 'node',
   // Add more setup options before each test is run
   setupFilesAfterEnv: ['<rootDir>/jest.setup.ts'],
+  // Creates + seeds an ephemeral test.db for the real-Prisma hardening suite.
+  globalSetup: '<rootDir>/jest.global-setup.js',
   moduleNameMapper: {
     '^@/(.*)$': '<rootDir>/src/$1',
   },
